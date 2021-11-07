@@ -81,9 +81,9 @@ return {
 
 定義が省略された場合でも扱える値が、タイプによって定義される
 
-数値の場合：`Default = 0`
-文字列の場合：`Default = ''`
-色の場合：すべて1.0のデフォルト値と_fallback/Scripts/02 Color.luaで定義されているColorの値
+* 数値の場合：`Default = 0`
+* 文字列の場合：`Default = ''`
+* 色の場合：すべて1.0のデフォルト値と_fallback/Scripts/02 Color.luaで定義されているColorの値
 ```
 Default        = '1.0, 1.0, 1.0, 1.0',
 Black          = color("0,0,0,1"),
@@ -108,4 +108,4 @@ HoloDarkOrange = color("#FF8800"),
 HoloRed        = color("#FF4444"),
 HoloDarkRed    = color("#CC0000"),
 ```
-その他：`Default = nil`
+* その他：`Default = nil`
