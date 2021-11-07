@@ -123,7 +123,7 @@ HoloDarkRed    = color("#CC0000"),
 ```Lua
 {
     Default = 0
-    Front = -1,
-    Rear = 1,
+    Front   = -1,
+    Rear    = 1,
 },
 ```
