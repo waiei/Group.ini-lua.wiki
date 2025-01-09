@@ -10,7 +10,7 @@ Seriesキーに対してバージョンとグループフォルダ名を指定�
 
 `Group.ini`
 ```Plain Text
-#SERIES:1:MyGroupX:MyGroupA;
+#SERIES:1:MyGroupZ:MyGroupY:MyGroupX;
 ```
 
 Seriesキーに対してVersionとグループフォルダ名をListで指定してください。
@@ -21,8 +21,9 @@ return {
   Series = {
     Version = 1,
     List = {
-      'MyGrouX',
-      'MyGroupA',
+      'MyGroupZ',
+      'MyGroupY',
+      'MyGroupX',
     }
   }
 }
