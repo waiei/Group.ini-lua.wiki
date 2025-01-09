@@ -1,5 +1,7 @@
 # MeterType：楽曲難易度尺度を設定する
 
+サポートテーマ: `WAIEI CitMin` `WAIEI2` `WAIEI`
+
 楽曲の難易度がおおまかに何段階かを設定します。  
 StepMania3.9Plusで実装されていた`#METERTYPE`と同等の動作をします。StepMania5では本体が対応していないためOffsetの更新等でSMファイルが更新されると記述が消えてしまいます。
 
