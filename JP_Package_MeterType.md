@@ -71,3 +71,8 @@ return {
 }
 ```
 上記の場合、songA、bossSongフォルダの楽曲はITG難易度として扱い、そのほかの楽曲はDDR難易度扱いとなります。
+
+## 結果
+![image](https://github.com/user-attachments/assets/967a6658-be07-4b6e-95a4-1bdbdd04ae8f)
+
+![image](https://github.com/user-attachments/assets/7848bde4-3122-4cb8-956b-c39064e08a3f)
