@@ -23,4 +23,6 @@ return {
 }
 ```
 
+## 結果
+
 ![image](https://github.com/user-attachments/assets/6c176cc4-db51-4b78-a0ec-066e144ad915)
