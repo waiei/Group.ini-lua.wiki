@@ -105,7 +105,7 @@ Url = 'https://sm.waiei.net/'
 
 ## Comment
 
-パッケージの配信先などのURLを定義します。
+パッケージの紹介文などのコメントを定義します。
 
 `group.ini`
 ```
@@ -143,6 +143,38 @@ Series = {
 ```
 
 [詳細ドキュメント](JP_Package_Series)
+
+----
+
+## SortList
+
+グループ内楽曲の表示順序・デフォルトの非表示を定義します。
+
+`group.ini`
+```
+#SORTLIST_FRONT:songC:songA:songB;
+#SORTLIST_REAR:bossSong;
+#SORTLIST_HIDDEN:secretSong;
+```
+
+`group.lua`
+```
+SortList = {
+  Front = {
+    'songC',
+    'songA',
+    'songB',
+  },
+  Rear = {
+    'bossSong',
+  },
+  Hidden = {
+    'secretSong',
+  },
+},
+```
+
+[詳細ドキュメント](JP_Package_SortList)
 
 ----
 
@@ -224,26 +256,6 @@ LyricType = 'Old'
 ```
 
 [詳細ドキュメント](JP_Package_LyricType)
-
-----
-
-## SortList
-
-歌詞の表示表現方法を設定します。設定したことによって変動する箇所はテーマの実装次第です。
-
-- このパラメータは曲単位で設定可能です。
-
-`group.ini`
-```
-#LYRICTYPE:Old;
-```
-
-`group.lua`
-```
-LyricType = 'Old'
-```
-
-[詳細ドキュメント](JP_Package_SortList)
 
 ----
 
