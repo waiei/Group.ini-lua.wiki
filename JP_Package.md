@@ -11,6 +11,8 @@ Group.ini-luaは次のテーマでサポートしています。
 - Group.lua
   - WAIEI CitMin
 
+----
+
 ## Group.ini-luaの作成方法
 
 ### Group.ini
@@ -43,7 +45,7 @@ return {
 }
 ```
 
-
+----
 
 ## Name
 
@@ -61,7 +63,7 @@ Name = '表示名'
 
 [詳細ドキュメント](JP_Package_Name)
 
-
+----
 
 ## GroupColor
 
@@ -79,7 +81,7 @@ GroupColor = Color('Blue')
 
 [詳細ドキュメント](JP_Package_GroupColor)
 
-
+----
 
 ## Url
 
@@ -97,7 +99,7 @@ Url = 'https://sm.waiei.net/'
 
 [詳細ドキュメント](JP_Package_Url)
 
-
+----
 
 ## Comment
 
@@ -115,7 +117,7 @@ Comment = 'パッケージの紹介コメントです。'
 
 [詳細ドキュメント](JP_Package_Comment)
 
-
+----
 
 ## Series
 
@@ -140,7 +142,7 @@ Series = {
 
 [詳細ドキュメント](JP_Package_Series)
 
-
+----
 
 ## OriginalName
 
@@ -160,7 +162,7 @@ OriginalName = 'org_folder_name'
 
 [詳細ドキュメント](JP_Package_OriginalName)
 
-
+----
 
 ## MenuColor
 
@@ -180,7 +182,7 @@ MenuColor = color('#ffff00ff')
 
 [詳細ドキュメント](JP_Package_MenuColor)
 
-
+----
 
 ## MeterType
 
@@ -200,7 +202,7 @@ MeterType = 'DDR X'
 
 [詳細ドキュメント](JP_Package_MeterType)
 
-
+----
 
 ## LyricType
 
@@ -221,7 +223,7 @@ LyricType = 'Old'
 
 [詳細ドキュメント](JP_Package_LyricType)
 
-
+----
 
 ## SortList
 
@@ -241,7 +243,7 @@ LyricType = 'Old'
 
 [詳細ドキュメント](JP_Package_LyricType)
 
-
+----
 
 ## ReceptorPosition
 
@@ -265,7 +267,7 @@ ReceptorPosition = {
 
 [詳細ドキュメント](JP_Package_ReceptorPosition)
 
-
+----
 
 ## Stage
 
@@ -286,7 +288,7 @@ Stage = '(YA) TATAMI'
 
 [詳細ドキュメント](JP_Package_Stage)
 
-
+----
 
 ## Folder
 
