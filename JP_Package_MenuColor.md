@@ -1,5 +1,7 @@
 # MenuColor：楽曲カラーを設定する
 
+サポートテーマ: `WAIEI CitMin` `WAIEI2` `WAIEI`
+
 選曲画面で表示される楽曲のカラーを設定します。  
 StepMania3.9Plusで実装されていた`#MENUCOLOR`と同等の動作をします。StepMania5では本体が対応していないためOffsetの更新等でSMファイルが更新されると記述が消えてしまいます。
 
