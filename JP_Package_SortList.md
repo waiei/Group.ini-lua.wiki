@@ -14,6 +14,8 @@ Group.iniでは、前方ソートの`#SORTLIST_FRONT`と後方ソートの`#SORT
 
 Group.iniではFrontとRearが別のパラメータとなっています。
 
+SortList_Front→未指定→SortList_Rearの順に、記述したフォルダ名の順序でソートされます。
+
 `Group.ini`
 
 ```Plain Text
@@ -54,9 +56,7 @@ return {
 上記の場合、次のようにソートされます。  
 `songC`→`songA`→`songB`→`default`→`bossSong`
 
-## 追加機能
-
-### Front/Rear以外の定義
+## Front/Rear以外の定義
 
 Group.iniにはこの機能はありません。
 
@@ -119,7 +119,9 @@ return {
 
 ### デフォルトの非表示
 
-Group.iniにはSORTLIST_HIDDENが追加されています。
+Group.iniにはSORTLIST_HIDDENが追加されています。  
+Hiddenで定義した楽曲フォルダはPreferredソート時には非表示となります。  
+タイトルソートやBPMソートといったほかのソートにすると初めて表示されます。
 
 `Group.ini`
 ```Plain Text
@@ -131,8 +133,6 @@ Group.iniにはSORTLIST_HIDDENが追加されています。
 ---
 
 Group.luaではDefault/Front/Rearともうひとつ、Hiddenキーが特殊な扱いとなります。  
-Hiddenで定義した楽曲フォルダはPreferredソート時には非表示となります。  
-タイトルソートやBPMソートといったほかのソートにすると初めて表示されます。  
 
 `Group.lua`
 ```Lua
