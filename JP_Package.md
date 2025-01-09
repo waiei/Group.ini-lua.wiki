@@ -243,7 +243,7 @@ LyricType = 'Old'
 LyricType = 'Old'
 ```
 
-[詳細ドキュメント](JP_Package_LyricType)
+[詳細ドキュメント](JP_Package_SortList)
 
 ----
 
