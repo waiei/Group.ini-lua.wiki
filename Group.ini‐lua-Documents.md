@@ -1,0 +1,2 @@
+- [Japanese(Original)](JP)
+- [English(DeepL)](EN)
