@@ -43,6 +43,8 @@ return {
 }
 ```
 
+
+
 ## Name
 
 グループフォルダ名を定義します。通常不可能な日本語などのマルチバイト文字を表示することができます。
@@ -58,6 +60,8 @@ Name = '表示名'
 ```
 
 [詳細ドキュメント](JP_Package_Name)
+
+
 
 ## GroupColor
 
@@ -75,6 +79,8 @@ GroupColor = Color('Blue')
 
 [詳細ドキュメント](JP_Package_GroupColor)
 
+
+
 ## Url
 
 パッケージの配信先などのURLを定義します。
@@ -90,6 +96,8 @@ Url = 'https://sm.waiei.net/'
 ```
 
 [詳細ドキュメント](JP_Package_Url)
+
+
 
 ## Comment
 
@@ -107,9 +115,38 @@ Comment = 'パッケージの紹介コメントです。'
 
 [詳細ドキュメント](JP_Package_Comment)
 
+
+
+## Series
+
+同シリーズのグループを指定した順序でソートできるように定義します。
+
+`grouop.ini`
+```
+#SERIES:1:groupZ:groupY:groupX;
+```
+
+`grouop.lua`
+```
+Series = {
+  Version = 1,
+  List = {
+    'groupZ',
+    'groupY',
+    'groupX',
+  }
+}
+```
+
+[詳細ドキュメント](JP_Package_Series)
+
+
+
 ## OriginalName
 
 グループフォルダの本来の名称を定義します。このパラメータは曲フォルダだけ別のグループに移動させても正しいフォルダにあるように認識させることを目的としたパラメータです。
+
+- このパラメータは曲単位で設定可能です。
 
 `grouop.ini`
 ```
@@ -123,14 +160,137 @@ OriginalName = 'org_folder_name'
 
 [詳細ドキュメント](JP_Package_OriginalName)
 
+
+
 ## MenuColor
+
+選曲画面などで表示される楽曲のカラーを設定します。曲名テキストやフレーム枠など、色が付く箇所はテーマの実装次第です。
+
+- このパラメータは曲単位で設定可能です。
+
+`grouop.ini`
+```
+#MENUCOLOR:1,1,0,1;
+```
+
+`grouop.lua`
+```
+MenuColor = color('#ffff00ff')
+```
+
+[詳細ドキュメント](JP_Package_MenuColor)
+
+
 
 ## MeterType
 
+選曲画面などで表示される楽曲の難易度尺度を設定します。設定したことによって変動する箇所はテーマの実装次第です。
+
+- このパラメータは曲単位で設定可能です。
+
+`grouop.ini`
+```
+#METERTYPE:DDR X;
+```
+
+`grouop.lua`
+```
+MeterType = 'DDR X'
+```
+
+[詳細ドキュメント](JP_Package_MeterType)
+
+
+
 ## LyricType
 
-## Sort
+歌詞の表示表現方法を設定します。設定したことによって変動する箇所はテーマの実装次第です。
+
+- このパラメータは曲単位で設定可能です。
+- このパラメータは将来的にGroup.ini-luaの標準パラメータから削除予定です。
+
+`grouop.ini`
+```
+#LYRICTYPE:Old;
+```
+
+`grouop.lua`
+```
+LyricType = 'Old'
+```
+
+[詳細ドキュメント](JP_Package_LyricType)
+
+
+
+## SortList
+
+歌詞の表示表現方法を設定します。設定したことによって変動する箇所はテーマの実装次第です。
+
+- このパラメータは曲単位で設定可能です。
+
+`grouop.ini`
+```
+#LYRICTYPE:Old;
+```
+
+`grouop.lua`
+```
+LyricType = 'Old'
+```
+
+[詳細ドキュメント](JP_Package_LyricType)
+
+
+
+## ReceptorPosition
+
+レセプター（ステップゾーン）の位置を設定します。
+
+- このパラメータは曲単位で設定可能です。
+- このパラメータはGroup.ini-luaの標準パラメータではありません。
+
+`grouop.ini`
+```
+#RECEPTORPOSITION:StepMania3|songA|songB:StepMania5|songC;
+```
+
+`grouop.lua`
+```
+ReceptorPosition = {
+  StepMania3 = {'songA', 'songB'},
+  StepMania5 = {'songC'},
+}
+```
+
+[詳細ドキュメント](JP_Package_ReceptorPosition)
+
+
+
+## Stage
+
+ゲーム中背景に表示するダンスステージを定義します。
+
+- このパラメータは曲単位で設定可能です。
+- このパラメータはGroup.ini-luaの標準パラメータではありません。
+
+`grouop.ini`
+```
+#STAGE:(YA) TATAMI;
+```
+
+`grouop.lua`
+```
+Stage = '(YA) TATAMI'
+```
+
+[詳細ドキュメント](JP_Package_Stage)
+
+
 
 ## Folder
 
-未実装です。将来的に実装予定です。
+ボスフォルダや、特定の楽曲だけプレイ可能なフォルダを定義します。
+
+- WAIEI2以前で実装していたEXFolder機能に置き換わるパラメータです。
+- 2025年1月現在は未実装です。優先的に実装予定です。
