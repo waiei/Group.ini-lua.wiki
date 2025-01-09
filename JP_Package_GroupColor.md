@@ -1,5 +1,7 @@
 # GroupColor：グループの色を設定
 
+サポートテーマ: `WAIEI CitMin`
+
 グループの色を定義します。<br>
 定義したことによりどのような挙動となるかはテーマの実装次第です。<br>
 この機能は[SN3](https://github.com/MidflightDigital/ddrsn3-theme)のテーマで追加されたパラメータです。 
