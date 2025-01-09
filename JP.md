@@ -3,3 +3,8 @@
 テーマ製作者、パッケージ製作者向けのGroup.iniとGroup.luaドキュメントページです。
 
 ENページはこのページをDeepLで翻訳したものとなります。
+
+## ドキュメント
+
+- [テーマ製作者向け（Group.ini-lua導入）](JP/Theme)
+- [パッケージ製作者向け（Group.ini-lua書式）](JP/Package)
