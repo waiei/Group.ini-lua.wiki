@@ -11,6 +11,8 @@ Group.ini-luaは次のテーマでサポートしています。
 - Group.lua
   - WAIEI CitMin
 
+※WAIEIシリーズ以外でもサポートしているテーマは存在します。対応状況がわかり次第追記予定です。
+
 ----
 
 ## Group.ini-luaの作成方法
