@@ -53,12 +53,12 @@ return {
 
 グループフォルダ名を定義します。通常不可能な日本語などのマルチバイト文字を表示することができます。
 
-`grouop.ini`
+`group.ini`
 ```
 #NAME:表示名;
 ```
 
-`grouop.lua`
+`group.lua`
 ```
 Name = '表示名'
 ```
@@ -71,12 +71,12 @@ Name = '表示名'
 
 グループのカラーを設定します。
 
-`grouop.ini`
+`group.ini`
 ```
 #GROUPCOLOR:0,0,1.0,1.0;
 ```
 
-`grouop.lua`
+`group.lua`
 ```
 GroupColor = Color('Blue')
 ```
@@ -89,12 +89,12 @@ GroupColor = Color('Blue')
 
 パッケージの配信先などのURLを定義します。
 
-`grouop.ini`
+`group.ini`
 ```
 #URL:https://sm.waiei.net/;
 ```
 
-`grouop.lua`
+`group.lua`
 ```
 Url = 'https://sm.waiei.net/'
 ```
@@ -107,12 +107,12 @@ Url = 'https://sm.waiei.net/'
 
 パッケージの配信先などのURLを定義します。
 
-`grouop.ini`
+`group.ini`
 ```
 #COMMENT:パッケージの紹介コメントです。;
 ```
 
-`grouop.lua`
+`group.lua`
 ```
 Comment = 'パッケージの紹介コメントです。'
 ```
@@ -125,12 +125,12 @@ Comment = 'パッケージの紹介コメントです。'
 
 同シリーズのグループを指定した順序でソートできるように定義します。
 
-`grouop.ini`
+`group.ini`
 ```
 #SERIES:1:groupZ:groupY:groupX;
 ```
 
-`grouop.lua`
+`group.lua`
 ```
 Series = {
   Version = 1,
@@ -152,12 +152,12 @@ Series = {
 
 - このパラメータは曲単位で設定可能です。
 
-`grouop.ini`
+`group.ini`
 ```
 #ORIGINALNAME:org_folder_name;
 ```
 
-`grouop.lua`
+`group.lua`
 ```
 OriginalName = 'org_folder_name'
 ```
@@ -172,12 +172,12 @@ OriginalName = 'org_folder_name'
 
 - このパラメータは曲単位で設定可能です。
 
-`grouop.ini`
+`group.ini`
 ```
 #MENUCOLOR:1,1,0,1;
 ```
 
-`grouop.lua`
+`group.lua`
 ```
 MenuColor = color('#ffff00ff')
 ```
@@ -192,12 +192,12 @@ MenuColor = color('#ffff00ff')
 
 - このパラメータは曲単位で設定可能です。
 
-`grouop.ini`
+`group.ini`
 ```
 #METERTYPE:DDR X;
 ```
 
-`grouop.lua`
+`group.lua`
 ```
 MeterType = 'DDR X'
 ```
@@ -213,12 +213,12 @@ MeterType = 'DDR X'
 - このパラメータは曲単位で設定可能です。
 - このパラメータは将来的にGroup.ini-luaの標準パラメータから削除予定です。
 
-`grouop.ini`
+`group.ini`
 ```
 #LYRICTYPE:Old;
 ```
 
-`grouop.lua`
+`group.lua`
 ```
 LyricType = 'Old'
 ```
@@ -233,12 +233,12 @@ LyricType = 'Old'
 
 - このパラメータは曲単位で設定可能です。
 
-`grouop.ini`
+`group.ini`
 ```
 #LYRICTYPE:Old;
 ```
 
-`grouop.lua`
+`group.lua`
 ```
 LyricType = 'Old'
 ```
@@ -254,12 +254,12 @@ LyricType = 'Old'
 - このパラメータは曲単位で設定可能です。
 - このパラメータはGroup.ini-luaの標準パラメータではありません。
 
-`grouop.ini`
+`group.ini`
 ```
 #RECEPTORPOSITION:StepMania3|songA|songB:StepMania5|songC;
 ```
 
-`grouop.lua`
+`group.lua`
 ```
 ReceptorPosition = {
   StepMania3 = {'songA', 'songB'},
@@ -278,12 +278,12 @@ ReceptorPosition = {
 - このパラメータは曲単位で設定可能です。
 - このパラメータはGroup.ini-luaの標準パラメータではありません。
 
-`grouop.ini`
+`group.ini`
 ```
 #STAGE:(YA) TATAMI;
 ```
 
-`grouop.lua`
+`group.lua`
 ```
 Stage = '(YA) TATAMI'
 ```
