@@ -1,5 +1,7 @@
 # SortList：グループ内楽曲のソート
 
+サポートテーマ: `WAIEI CitMin` `WAIEI2 *` `WAIEI *` *HIDDENは未対応
+
 StepManiaではデフォルトのグループ順ソートとは別にユーザーソート（Preferredソート）が存在します。  
 Group.ini/luaのSortListを使用することでPreferredソート用のファイルを生成し、好きな順に楽曲を定義することができます。  
 Group.iniでは、前方ソートの`#SORTLIST_FRONT`と後方ソートの`#SORTLIST_REAR`でキーが異なっていましたが、Group.luaでは`SortList`で統一されています。
