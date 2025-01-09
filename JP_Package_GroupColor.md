@@ -2,7 +2,9 @@
 
 グループの色を定義します。  
 定義したことによりどのような挙動となるかはテーマの実装次第です。  
-この機能は[SN3](https://github.com/MidflightDigital/ddrsn3-theme)のテーマで追加されたパラメータです。
+この機能は[SN3](https://github.com/MidflightDigital/ddrsn3-theme)のテーマで追加されたパラメータです。 
+
+- このパラメータはグループで1つ定義します。
 
 ## 基本
 
