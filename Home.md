@@ -1,3 +1,3 @@
 # Group.ini‐lua Documents
-- [Japanese(Original)](JP)
-- [English(DeepL)](EN)
+- [Japanese(Original)](Japanese)
+- [English(DeepL)](English)
