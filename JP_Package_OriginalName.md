@@ -39,7 +39,7 @@ Group.iniでは`:`で定義を区切って複数書くことができます。�
 
 ```Plain Text
 #ORIGINALNAME:
-// DefaultDefault
+// Default
 Folder name
 :
 // Original
