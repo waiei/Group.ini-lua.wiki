@@ -47,6 +47,8 @@ return {
 }
 ```
 
+`group.ini` と `group.lua` が両方存在する場合、 `group.lua` の方が優先されます。
+
 ----
 
 ## Name
