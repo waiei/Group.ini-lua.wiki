@@ -1,3 +1,5 @@
+[Home](Home) / [Japanese](Japanese)
+
 # Group.luaルール
 
 ## 原則
