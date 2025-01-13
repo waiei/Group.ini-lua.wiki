@@ -10,14 +10,14 @@
 
 ## 基本
 
-Seriesキーに対してバージョンとグループフォルダ名を指定してください。
+Group.iniではSeriesキーに対してバージョンとグループフォルダ名を指定してください。
 
 `Group.ini`
 ```Plain Text
 #SERIES:1:MyGroupZ:MyGroupY:MyGroupX;
 ```
 
-Seriesキーに対してVersionとグループフォルダ名をListで指定してください。
+Group.luaではSeriesキーに対してVersionとグループフォルダ名をListで指定してください。
 
 `Group.lua`
 ```Lua
