@@ -1,3 +1,5 @@
+[Home](Home) / [Japanese](Japanese) / [JP_Package](JP_Package)
+
 # MeterType：楽曲難易度尺度を設定する
 
 サポートテーマ: `WAIEI CitMin` `WAIEI2` `WAIEI`
