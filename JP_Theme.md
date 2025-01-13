@@ -46,7 +46,7 @@ git clone https://github.com/waiei/Group.ini-lua.git
 
 ここでは参考に下記のmetricsを用意してデフォルトテーマを継承します。
 
-`metrics.ini`
+`Themes/MyTheme/metrics.ini`
 ```ini
 [Global]
 FallbackTheme=default
@@ -54,7 +54,7 @@ FallbackTheme=default
 
 LoadActorまたはdofileを使用してグローバル変数にgroup_luaを読み込みます。
 
-`Scripts/Sample.lua`
+`Themes/MyTheme/Scripts/Sample.lua`
 ```lua
 GROUP = LoadActor('group/group_lua')
 ```
@@ -68,7 +68,7 @@ return {
 }
 ```
 
-`BGAnimations/ScreenTitleMenu overlay.lua`
+`Themes/MyTheme/BGAnimations/ScreenTitleMenu overlay.lua`
 ```lua
 GROUP:Scan()
 SCREENMAN:SystemMessage(GROUP:Name('MyGroup'))
