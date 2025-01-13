@@ -1,3 +1,5 @@
+[Home](Home) / [Japanese](Japanese) / [JP_Package](JP_Package)
+
 # Stage：背景ステージの設定
 
 サポートテーマ: `WAIEI CitMin`
