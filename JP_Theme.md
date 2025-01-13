@@ -44,6 +44,12 @@ git clone https://github.com/waiei/Group.ini-lua.git
 　📄ThemeInfo.ini
 ```
 
+`metrics.ini`
+```ini
+[Global]
+FallbackTheme=default
+```
+
 `Scripts/Sample.lua`
 ```lua
 GROUP = LoadActor('group/group_lua')
@@ -58,7 +64,7 @@ return {
 }
 ```
 
-`Themes/MyTheme/BGAnimations/ScreenTitleMenu overlay.lua`
+`BGAnimations/ScreenTitleMenu overlay.lua`
 ```lua
 GROUP:Scan()
 SCREENMAN:SystemMessage(GROUP:Name('MyGroup'))
