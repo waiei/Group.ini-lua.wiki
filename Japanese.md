@@ -6,5 +6,5 @@ ENページはこのページをDeepLで翻訳したものとなります。
 
 ## ドキュメント一覧
 
-- [テーマ製作者向け（Group.ini-lua導入）](JP-Theme)
+- [テーマ製作者向け（Group.ini-lua導入）](JP_Theme)
 - [パッケージ製作者向け（Group.ini-lua書式）](JP_Package)
