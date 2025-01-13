@@ -1,3 +1,5 @@
+[Home](Home) / [Japanese](Japanese) / [JP_Package](JP_Package)
+
 # OriginalName：指定グループの楽曲として扱う
 
 サポートテーマ: `WAIEI CitMin` `WAIEI2`
