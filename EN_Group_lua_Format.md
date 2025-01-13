@@ -1,6 +1,6 @@
 [Home](Home) / [English](English)
 
-[Original document](JP_Group_lua_Format)
+[JP (Original)](JP_Group_lua_Format)
 
 # Group.lua Rules
 
