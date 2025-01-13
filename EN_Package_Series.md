@@ -2,7 +2,7 @@
 
 [JP (Original)](JP_Package_Series)
 
-# Series：Series definition and sorting
+# Series: Series definition and sorting
 
 Supports: `WAIEI CitMin`
 
