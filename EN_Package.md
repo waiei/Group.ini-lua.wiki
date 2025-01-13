@@ -93,7 +93,7 @@ GroupColor = Color('Blue')
 
 ## Url
 
-パッケージの配信先などのURLを定義します。
+Define the URL of the package's website or other URL.
 
 `group.ini`
 ```
@@ -111,16 +111,16 @@ Url = 'https://sm.waiei.net/'
 
 ## Comment
 
-パッケージの紹介文などのコメントを定義します。
+Define comments such as an introduction to the package.
 
 `group.ini`
 ```
-#COMMENT:パッケージの紹介コメントです。;
+#COMMENT:Here is the package introduction.;
 ```
 
 `group.lua`
 ```
-Comment = 'パッケージの紹介コメントです。'
+Comment = 'Here is the package introduction.'
 ```
 
 [More Details](EN_Package_Comment)
@@ -129,7 +129,7 @@ Comment = 'パッケージの紹介コメントです。'
 
 ## Series
 
-同シリーズのグループを指定した順序でソートできるように定義します。
+Define groups of the same series to be sortable in a specified order.
 
 `group.ini`
 ```
@@ -154,7 +154,7 @@ Series = {
 
 ## SortList
 
-グループ内楽曲の表示順序・デフォルトの非表示を定義します。
+Defines the order in which songs in a group are displayed and the default hidden songs.
 
 `group.ini`
 ```
@@ -186,9 +186,9 @@ SortList = {
 
 ## OriginalName
 
-グループフォルダの本来の名称を定義します。このパラメータは曲フォルダだけ別のグループに移動させても正しいフォルダにあるように認識させることを目的としたパラメータです。
+Defines the original name of the group folder. This parameter is intended to make the song folder be recognized as being in the correct folder even if only the song folder is moved to another group.
 
-- このパラメータは曲単位で設定可能です。
+- This parameter can be set per song.
 
 `group.ini`
 ```
@@ -206,9 +206,9 @@ OriginalName = 'org_folder_name'
 
 ## MenuColor
 
-選曲画面などで表示される楽曲のカラーを設定します。曲名テキストやフレーム枠など、色が付く箇所はテーマの実装次第です。
+Sets the color of the music displayed on the music selection screen, etc. The location of the song title text, frame frame, and other areas that will be colored depends on the implementation of the theme.
 
-- このパラメータは曲単位で設定可能です。
+- This parameter can be set per song.
 
 `group.ini`
 ```
@@ -226,9 +226,9 @@ MenuColor = color('#ffff00ff')
 
 ## MeterType
 
-選曲画面などで表示される楽曲の難易度尺度を設定します。設定したことによって変動する箇所はテーマの実装次第です。
+Set the criteria for the difficulty level to be displayed on the music selection screen, etc. The part that changes depending on the setting depends on the implementation of the theme.
 
-- このパラメータは曲単位で設定可能です。
+- This parameter can be set per song.
 
 `group.ini`
 ```
@@ -246,10 +246,10 @@ MeterType = 'DDR X'
 
 ## LyricType
 
-歌詞の表示表現方法を設定します。設定したことによって変動する箇所はテーマの実装次第です。
+Set how the lyrics are presented. The behavior of the setting depends on the implementation of the theme.
 
-- このパラメータは曲単位で設定可能です。
-- このパラメータは将来的にGroup.ini-luaの標準パラメータから削除予定です。
+- This parameter can be set per song.
+- This parameter will be removed from the standard parameters of Group.ini-lua in the future.
 
 `group.ini`
 ```
@@ -267,10 +267,10 @@ LyricType = 'Old'
 
 ## ReceptorPosition
 
-レセプター（ステップゾーン）の位置を設定します。
+Sets the position of the receptor (step zone).
 
-- このパラメータは曲単位で設定可能です。
-- このパラメータはGroup.ini-luaの標準パラメータではありません。
+- This parameter can be set per song.
+- This parameter is not a standard parameter of Group.ini-lua.
 
 `group.ini`
 ```
@@ -291,10 +291,10 @@ ReceptorPosition = {
 
 ## Stage
 
-ゲーム中背景に表示するダンスステージを定義します。
+Defines the dance stage to be displayed in the background of the game screen.
 
-- このパラメータは曲単位で設定可能です。
-- このパラメータはGroup.ini-luaの標準パラメータではありません。
+- This parameter can be set per song.
+- This parameter is not a standard parameter of Group.ini-lua.
 
 `group.ini`
 ```
@@ -312,7 +312,7 @@ Stage = '(YA) TATAMI'
 
 ## Folder
 
-ボスフォルダや、特定の楽曲だけプレイ可能なフォルダを定義します。
+Define a folder where only certain songs can be played.
 
-- WAIEI2以前で実装していたEXFolder機能に置き換わるパラメータです。
-- 2025年1月現在は未実装です。優先的に実装予定です。
+- This parameter replaces the EXFolder function implemented before WAIEI2.
+- Not implemented as of January 2025. It will be implemented as a priority feature in the future.
