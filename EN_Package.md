@@ -37,7 +37,7 @@ Create a file named `group.ini` in the group folder and define each parameter.
 
 Create a file named `group.lua` in the group folder and define the Lua code to return the table type.
 ```Lua
--- コメントはこのように書きます
+-- If you write it this way, it will be recognized as a comment
 return {
   Name = '表示名',
   MeterType = 'DDR X',
