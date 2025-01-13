@@ -1,3 +1,5 @@
+[Home](Home) / [Japanese](Japanese) / [JP_Package](JP_Package)
+
 # GroupColor：グループの色を設定
 
 サポートテーマ: `WAIEI CitMin`
