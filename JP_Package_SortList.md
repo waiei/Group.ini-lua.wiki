@@ -1,3 +1,5 @@
+[Home](Home) / [Japanese](Japanese) / [JP_Package](JP_Package)
+
 # SortList：グループ内楽曲のソート
 
 サポートテーマ: `WAIEI CitMin` `WAIEI2 *` `WAIEI *` *HIDDENは未対応
