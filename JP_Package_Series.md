@@ -1,3 +1,5 @@
+[Home](Home) / [Japanese](Japanese) / [JP_Package](JP_Package)
+
 # Series：シリーズの定義とソート
 
 サポートテーマ: `WAIEI CitMin`
