@@ -1,4 +1,4 @@
-[← 戻る](Japanese)
+[Home](Home) / [Japanese](Japanese)
 
 # テーマ製作者向け資料
 
