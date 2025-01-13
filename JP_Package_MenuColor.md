@@ -1,3 +1,5 @@
+[Home](Home) / [Japanese](Japanese) / [JP_Package](JP_Package)
+
 # MenuColor：楽曲カラーを設定する
 
 サポートテーマ: `WAIEI CitMin` `WAIEI2` `WAIEI`
