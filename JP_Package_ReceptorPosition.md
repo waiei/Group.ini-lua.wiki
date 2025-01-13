@@ -1,3 +1,5 @@
+[Home](Home) / [Japanese](Japanese) / [JP_Package](JP_Package)
+
 # ReceptorPosition：レセプター（ステップゾーン）の位置を変更する
 
 サポートテーマ: `WAIEI CitMin`
