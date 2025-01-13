@@ -44,11 +44,15 @@ git clone https://github.com/waiei/Group.ini-lua.git
 　📄ThemeInfo.ini
 ```
 
+ここでは参考に下記のmetricsを用意してデフォルトテーマを継承します。
+
 `metrics.ini`
 ```ini
 [Global]
 FallbackTheme=default
 ```
+
+LoadActorまたはdofileを使用してグローバル変数にgroup_luaを読み込みます。
 
 `Scripts/Sample.lua`
 ```lua
