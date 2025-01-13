@@ -129,11 +129,11 @@ return {
 
 ### 3. It is assumed that a number, string, or color is defined, and default values are automatically defined accordingly
 
-定義が省略された場合でも扱える値が、タイプによって定義される
+If the definition section is omitted, the definition section will be set automatically. What definitions are made depends on the type returned.
 
-* 数値の場合：`Default = 0`
-* 文字列の場合：`Default = ''`
-* 色の場合：すべて1.0のデフォルト値と_fallback/Scripts/02 Color.luaで定義されているColorの値
+* Number: `Default = 0`
+* String: `Default = ''`
+* Color: See the following values
 ```
 Default        = '1.0, 1.0, 1.0, 1.0',
 Black          = color("0,0,0,1"),
@@ -158,10 +158,10 @@ HoloDarkOrange = color("#FF8800"),
 HoloRed        = color("#FF4444"),
 HoloDarkRed    = color("#CC0000"),
 ```
-* テーブル：`Default = {}`
-* その他：`Default = nil`
+* Table: `Default = {}`
+* Other: `Default = nil`
 
-ただし、このデフォルト値はあくまで汎用パラメータの定義であり、一部パラメータでは追加の定義が存在する
+However, additional definitions exist for some parameters.
 
 `SortList`
 ```Lua
@@ -172,10 +172,10 @@ HoloDarkRed    = color("#CC0000"),
 },
 ```
 
-色パラメータは値取得後、それが文字列の場合color関数を通した値を返却する
+If a string is set for a parameter that returns a color type, the return value of the color function is obtained.
 
-`例`
+`Example`
 ```Lua
-    -- color('1.0, 0.0, 0.2, 1.0') の値が返却される
+    -- The value of color('1.0, 0.0, 0.2, 1.0') is returned
     MenuColor = '1.0, 0.0, 0.2, 1.0',
 ```
