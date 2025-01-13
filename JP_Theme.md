@@ -1,0 +1,78 @@
+# テーマ製作者向け資料
+
+## 導入
+リポジトリをクローンするか、トップページの `Code` ボタンをクリックして `Download ZIP` で一式を入手してください。
+
+`クローン`
+```shell
+git clone https://github.com/waiei/Group.ini-lua.git
+```
+
+`直接ダウンロード`
+
+![image](https://github.com/user-attachments/assets/d29239ca-80c6-4af8-8781-2965288fd5bd)
+
+実際に使用するのは `lua` フォルダの中にある `group_ini.lua` と `group_lua.lua` の2つとなります。
+
+![image](https://github.com/user-attachments/assets/cb3fa2dc-854c-490c-945d-e003f31a4ddc)
+
+## テーマへの組み込み
+
+テーマ内の任意のフォルダに`group_ini.lua` と `group_lua.lua` を格納し、Scriptsフォルダ内にあるファイルから `group_lua.lua` をグローバル変数で呼び出してください。
+
+`例`
+```
+📁MyTheme
+　📁Scripts
+　　📁group
+　　　📄group_ini.lua
+　　　📄group_lua.lua
+　　📄Sample.lua
+　📄metrics.ini
+　📄ThemeInfo.ini
+```
+
+`Scripts/Sample.lua`
+```lua
+GROUP = LoadActor('group/group_lua')
+```
+
+上記で代入した変数 `GROUP` を使用してGroup.ini-luaの機能を使用することができるようになります。
+
+`Songs/MyGroup/group.lua`
+```lua
+return {
+  Name = 'グループ名'
+}
+```
+
+`Themes/MyTheme/BGAnimations/ScreenTitleMenu overlay.lua`
+```lua
+GROUP:Scan()
+SCREENMAN:SystemMessage(GROUP:Name('MyGroup'))
+
+return Def.ActorFrame({})
+```
+
+![image](https://github.com/user-attachments/assets/69b2a6dd-da68-470a-a747-fd1f6ae3a6dc)
+
+## 追加される関数
+
+### Scan
+### Raw
+### Name
+### GroupColor
+### Url
+### Comment
+### OriginalName
+### MenuColor
+### MeterType
+### LyricType
+### Custom
+### GroupSort
+### Sort
+### AddKey
+### Fallback
+### Define
+### FolderSong
+### FolderList
