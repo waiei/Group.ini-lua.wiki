@@ -1,3 +1,5 @@
+[Home](Home) / [Japanese](Japanese) / [JP_Theme](JP_Theme)
+
 # Name：表示グループ名の設定
 
 サポートテーマ: `WAIEI CitMin` `WAIEI2` `WAIEI`
