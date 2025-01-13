@@ -1,5 +1,15 @@
 # テーマ製作者向け資料
 
+Grouop.iniやGroup.luaをテーマで使用するためにはファイルを読み込んで解析する必要がありますが、<br>
+それらの処理を簡単に行えるようにする解析スクリプトを配布しています。
+
+## サポート本体
+Group.ini-lua解析スクリプトは次の本体で動作確認をしています。
+- StepMania 5.0.12
+- StepMania 5.1 beta2
+- Project OutFox 0.4.19 LTS
+- Project OutFox 0.5 (Pre043)
+
 ## 導入
 リポジトリをクローンするか、トップページの `Code` ボタンをクリックして `Download ZIP` で一式を入手してください。
 
