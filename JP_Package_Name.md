@@ -1,4 +1,4 @@
-[Home](Home) / [Japanese](Japanese) / [JP_Theme](JP_Theme)
+[Home](Home) / [Japanese](Japanese) / [JP_Package](JP_Package)
 
 # Name：表示グループ名の設定
 
