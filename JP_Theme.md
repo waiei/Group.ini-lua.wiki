@@ -81,18 +81,74 @@ return Def.ActorFrame({})
 ## 追加される関数
 
 ### Scan
+
+`Scan(string p1)`
+- p1 (option): グループ名
+
 ### Raw
+
+`Raw(string p1, string p2)`
+- p1: グループ名
+- p2 (option): パラメータ名
+
 ### Name
+
+`Name(string p1)`
+- p1: グループ名
+
 ### GroupColor
+
+`Name(string p1)`
+- p1: グループ名
+
 ### Url
+
+`Url(string p1)`
+- p1: グループ名
+
 ### Comment
+
+`Comment(string p1)`
+- p1: グループ名
+
 ### OriginalName
+
+`OriginalName(song p1)`
+- p1: Song型
+
 ### MenuColor
+
+`MenuColor(song p1)`
+- p1: Song型
+
 ### MeterType
+
+`MeterType(song p1)`
+- p1: Song型
+
 ### LyricType
+
+`LyricType(song p1)`
+- p1: Song型
+
 ### Custom
+
+`Custom(string/song p1, string p2, string p3)`
+- p1: グループ名またはSong型
+- p2: パラメータ名
+- p3 (option): 定義名
+
 ### GroupSort
+
+`GroupSort(string p1)`
+- p1: グループ名
+
 ### Sort
+
+`Sort(string p1, bool p2)`
+- p1: Preferredソート定義ファイル名
+- p2 (option): Group.ini-luaのNameパラメータでソート（デフォルト: true）
+
 ### AddKey
 ### Fallback
 ### Define
