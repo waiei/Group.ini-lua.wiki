@@ -1,3 +1,5 @@
+[Home](Home) / [Japanese](Japanese) / [JP_Package](JP_Package)
+
 # LyricType：歌詞の表示表現を設定する
 
 サポートテーマ: `WAIEI CitMin` `WAIEI2 *` `WAIEI *` *Oldのみ対応
