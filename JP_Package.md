@@ -1,4 +1,4 @@
-[← 戻る](Japanese)
+[Home](Home) / [Japanese](Japanese)
 
 # パッケージ製作者向け資料
 
