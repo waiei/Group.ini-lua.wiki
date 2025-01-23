@@ -4,7 +4,7 @@
 
 Group.ini and Group.lua documents for theme creators and package creators.
 
-EN page is a translation of this page using DeepL.
+EN page is a translation of Japanese page using DeepL.
 
 ## Document List
 
