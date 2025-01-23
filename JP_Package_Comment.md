@@ -18,7 +18,7 @@ Group.iniではCommentキーに対してテキストを指定してください�
 #COMMENT:パッケージの紹介コメントです。|改行は縦線で区切ります。;
 ```
 
-Grouop.luaではCommentキーに対してテキストを指定してください。Luaの文字列なので`\n`で改行します。
+Group.luaではCommentキーに対してテキストを指定してください。Luaの文字列なので`\n`で改行します。
 
 `Group.lua`
 ```Lua
