@@ -20,7 +20,7 @@ In Group.ini, the text specified in the Comment key is treated as a comment. Use
 #COMMENT:This is the introductory comment for the package.|Line breaks are separated by vertical lines.;
 ```
 
-In Grouop.lua, specify text for the Comment key. It is a Lua string, so use `\n` to break the line.
+In Group.lua, specify text for the Comment key. It is a Lua string, so use `\n` to break the line.
 
 `Group.lua`
 ```Lua
