@@ -17,7 +17,7 @@ In Group.ini, the text specified in the Comment key is treated as a comment. Use
 
 `Group.ini`
 ```Plain Text
-#COMMENT:This is the introductory comment for the package. |Line breaks are separated by vertical lines.;
+#COMMENT:This is the introductory comment for the package.|Line breaks are separated by vertical lines.;
 ```
 
 In Grouop.lua, specify text for the Comment key. It is a Lua string, so use `\n` to break the line.
@@ -25,6 +25,6 @@ In Grouop.lua, specify text for the Comment key. It is a Lua string, so use `\n`
 `Group.lua`
 ```Lua
 return {
-    Comment = 'This is the introductory comment for the package. \nUse control characters to break lines.',
+    Comment = 'This is the introductory comment for the package.\nUse control characters to break lines.',
 }
 ```
