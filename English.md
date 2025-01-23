@@ -1,5 +1,7 @@
 [Home](Home)
 
+[JP (Original)](Japanese)
+
 # Group.ini-lua Documents
 
 Group.ini and Group.lua documents for theme creators and package creators.
