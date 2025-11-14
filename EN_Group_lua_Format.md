@@ -2,181 +2,182 @@
 
 [JP (Original)](JP_Group_lua_Format)
 
-# Group.lua Rules
+# Group.lua Format / Rules
 
-## Principle
+## Principles
 
-1. It can only be defined for the target group.
-1. All parameters can be described in the same way.
-1. It is assumed that a number, string, or color is defined, and default values are automatically defined accordingly.
+1. Definitions are **local** to the target group.
+1. All parameters utilize a **consistent definition syntax**.
+1. Parameters are assumed to define either a **Number, String, or Color**, and appropriate default values are automatically provided based on the type.
 
-***
+---
 
-### 1. It can only be defined for the target group
+### 1. Definitions are local to the target group
 
-It is not allowed to define information for Songs outside the folder where group.lua is located.
+It is **not allowed** to define information for songs that are located outside the folder where group.lua resides.
 
 `Example`
 ```
+
 📁group1
 　📁song1-A
 　📁song1-B
 　📄group.lua
 📁group2
 　📁song2-A
-```
-In this state, it is not possible to define song colors, etc. for song2-A in group.lua that exists in the group1 folder.<br>
-It may work depending on the theme, but it is not the correct way to write it.
+
+````
+In this scenario, group.lua inside the group1 folder **cannot** define parameters (such as song colors) for song2-A.
+(Although some themes might still execute this, it is not the **correct writing convention**.)
 
 `OK`
 ```Lua
 return {
-    MenuColor = {
-        Red = {
-            'song1-A',
-            'song1-B',
-        },
-    },
+    MenuColor = {
+        Red = {
+            'song1-A',
+            'song1-B',
+        },
+    },
 }
-```
+````
 
 `NG`
-```Lua
+
+```lua
 return {
-    MenuColor = {
-        Red = {
-            '../group2/song2-A',
-        },
-    },
+    MenuColor = {
+        Red = {
+            '../group2/song2-A', -- Use of relative paths outside the group is prohibited.
+        },
+    },
 }
 ```
 
-***
+-----
 
-### 2. All parameters can be described in the same way
+### 2\. All parameters utilize a consistent definition syntax
 
-All parameters are defined by `Parameter = Value`.
+All parameters are defined using the structure: `Parameter = Value,`
 
-When Value is defined in a table, it can be defined per folder that exists in the group.<br>
-In this case, the element that defines the value to be applied and the element that specifies the song folder are described separately.
+When **Value** is defined as a table, it allows for definitions that are specific to individual song folders within the group.
+In this complex form, the structure is split into two parts: a table that **defines the set of values** available, and a table that **assigns these values to specific song folders**.
 
-As an exception, this rule does not apply to “Series” because it involves a folder in a higher level hierarchy.
+> **Note:** The **Series** parameter is an exception to this rule, as its definition involves a higher-level folder hierarchy.
 
-#### Definitional section
-* Definition sections are defined by table type.
-* The definition section does not specify a key, but defines it as index [1].
-* The Default key in the Definition section is treated as the value of the song that was not defined in the later specified section.
+#### Value Definition Table
 
-#### Designated section
-* The designated section is a table with the same key name as defined in the definition section.
-* In principle, the contents of the table in the designated section are of the table type, which enumerates strings of song folder names.
-* If defined in a table instead of a string of song folder names, define the song folder names in [1] and any other free keys.
+This section defines the possible values that can be applied to songs:
 
-```Lua
+  * Defined as a **sequential table** (without keys, accessible by index `[1]`).
+  * The **Default** key serves as the fallback value for any song not explicitly assigned in the **Song Assignment Table**.
+
+#### Song Assignment Table
+
+This section assigns the defined values to specific songs:
+
+  * This is a **keyed table** that uses the same key names as the defined values (e.g., `Pink`, `Aqua`).
+  * In principle, the contents are a sequential list (array) of **song folder names (strings)**.
+  * If defined as a table instead of a simple string, the song folder name must be defined at **index [1]**, allowing other keys to be used for free parameters.
+
+<!-- end list -->
+
+```lua
 return {
-    MenuColor = {
-        -- Definitional section
-        {
-            Default = '1.0, 0.5, 0.1, 1.0',
-            Pink    = '1.0, 0.3, 0.8, 1.0',
-            Aqua    = '0.3, 0.9, 1.0, 1.0',
-        },
-        -- Designated section
-        Pink = {
-            'song1',
-            'song2',
-        },
-        Aqua = {
-            'song3',
-            {'song4', ExtraParams = 1},    -- Define the song folder name in [1]
-        },
-    },
+    MenuColor = {
+        -- Value Definition Table (Defines available colors)
+        {
+            Default = '1.0, 0.5, 0.1, 1.0',
+            Pink    = '1.0, 0.3, 0.8, 1.0',
+            Aqua    = '0.3, 0.9, 1.0, 1.0',
+        },
+        -- Song Assignment Table (Assigns colors to songs)
+        Pink = {
+            'song1',
+            'song2',
+        },
+        Aqua = {
+            'song3',
+            {'song4', ExtraParams = 1},    -- Song folder name must be at index [1].
+        },
+    },
 }
 ```
 
-If Value is set to a non-table type, only the default value is considered defined and all parameters in the group will have the same value.
+If **Value** is set to a non-table type (e.g., a simple string or number), it is interpreted as defining only the default value. In this case, **all songs in the group will inherit this single value.**
 
 `Example`
-```Lua
+
+```lua
 return {
-    MenuColor = '0.4, 0.8, 1, 1',
+    MenuColor = '0.4, 0.8, 1, 1',
 }
 ```
 
-In this case, it is treated the same as the following
-```Lua
+This is treated identically to the following structure:
+
+```lua
 return {
-    MenuColor = {
-        {
-            Default = '0.4, 0.8, 1, 1',
-        },
-    },
+    MenuColor = {
+        {
+            Default = '0.4, 0.8, 1, 1',
+        },
+    },
 }
 ```
 
-The determination of whether the definition is on a per-song basis or only the default value is determined by whether the Value is a table or not.<br>
-If you want the default value to be a table, define it in a function.
+Whether the definition is a complex per-song assignment or a simple default-only value is determined by whether the **Value** is a table or not.
+If the intended default value **itself** is a table, it must be **wrapped in a function** to prevent misinterpretation.
 
 `Example`
-```Lua
+
+```lua
 return {
-    MyParameter = function()
-        return {1, 2, 3}
-    end,
+    MyParameter = function()
+        return {1, 2, 3} -- The default value is the table {1, 2, 3}
+    end,
 }
 ```
 
-***
+-----
 
-### 3. It is assumed that a number, string, or color is defined, and default values are automatically defined accordingly
+### 3\. Default values are automatically provided based on the assumed type (Number, String, or Color)
 
-If the definition section is omitted, the definition section will be set automatically. What definitions are made depends on the type returned.
+If a definition is omitted, a usable value is automatically defined based on the parameter's expected data type.
 
-* Number: `Default = 0`
-* String: `Default = ''`
-* Color: See the following values
+  * **Number**: `Default = 0`
+  * **String**: `Default = ''` (Empty string)
+  * **Color**: The default value is defined as `Default = '1.0, 1.0, 1.0, 1.0'` (White) plus the predefined colors from `_fallback/Scripts/02 Color.lua`.
+
+<!-- end list -->
+
 ```
-Default        = '1.0, 1.0, 1.0, 1.0',
-Black          = color("0,0,0,1"),
-White          = color("1,1,1,1"),
-Red            = color("#ed1c24"),
-Blue           = color("#00aeef"),
-Green          = color("#39b54a"),
-Yellow         = color("#fff200"),
-Orange         = color("#f7941d"),
-Purple         = color("#92278f"),
-Outline        = color("0,0,0,0.5"),
-Invisible      = color("1,1,1,0"),
-Stealth        = color("0,0,0,0"),
-HoloBlue       = color("#33B5E5"),
-HoloDarkBlue   = color("#0099CC"),
-HoloPurple     = color("#AA66CC"),
-HoloDarkPurple = color("#9933CC"),
-HoloGreen      = color("#99CC00"),
-HoloDarkGreen  = color("#669900"),
-HoloOrange     = color("#FFBB33"),
-HoloDarkOrange = color("#FF8800"),
-HoloRed        = color("#FF4444"),
-HoloDarkRed    = color("#CC0000"),
+Default        = '1.0, 1.0, 1.0, 1.0',
+Black          = color("0,0,0,1"),
+... (List of colors)
+HoloDarkRed    = color("#CC0000"),
 ```
-* Table: `Default = {}`
-* Other: `Default = nil`
 
-However, additional definitions exist for some parameters.
+  * **Table**: `Default = {}` (Empty table)
+  * **Other**: `Default = nil`
 
-`SortList`
-```Lua
+> **Note:** Additional specific definitions override the generic defaults for some parameters.
+
+`SortList` (Example of specific default definitions)
+
+```lua
 {
-    Default = 0
-    Front   = -1,
-    Rear    = 1,
+    Default = 0,
+    Front   = -1, -- Songs assigned 'Front' are sorted to the start
+    Rear    = 1,  -- Songs assigned 'Rear' are sorted to the end
 },
 ```
 
-If a string is set for a parameter that returns a color type, the return value of the color function is obtained.
+If a color-type parameter is given a string value, the engine automatically converts and returns the result of the `color()` function on that string.
 
 `Example`
-```Lua
-    -- The value of color('1.0, 0.0, 0.2, 1.0') is returned
-    MenuColor = '1.0, 0.0, 0.2, 1.0',
+
+```lua
+    MenuColor = '1.0, 0.0, 0.2, 1.0',
+    -- Returns the value of color('1.0, 0.0, 0.2, 1.0')
 ```
