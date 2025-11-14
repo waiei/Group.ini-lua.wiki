@@ -149,13 +149,29 @@ If a definition is omitted, a usable value is automatically defined based on the
   * **String**: `Default = ''` (Empty string)
   * **Color**: The default value is defined as `Default = '1.0, 1.0, 1.0, 1.0'` (White) plus the predefined colors from `_fallback/Scripts/02 Color.lua`.
 
-<!-- end list -->
-
 ```
-Default        = '1.0, 1.0, 1.0, 1.0',
-Black          = color("0,0,0,1"),
-... (List of colors)
-HoloDarkRed    = color("#CC0000"),
+Default        = '1.0, 1.0, 1.0, 1.0',
+Black          = color("0,0,0,1"),
+White          = color("1,1,1,1"),
+Red            = color("#ed1c24"),
+Blue           = color("#00aeef"),
+Green          = color("#39b54a"),
+Yellow         = color("#fff200"),
+Orange         = color("#f7941d"),
+Purple         = color("#92278f"),
+Outline        = color("0,0,0,0.5"),
+Invisible      = color("1,1,1,0"),
+Stealth        = color("0,0,0,0"),
+HoloBlue       = color("#33B5E5"),
+HoloDarkBlue   = color("#0099CC"),
+HoloPurple     = color("#AA66CC"),
+HoloDarkPurple = color("#9933CC"),
+HoloGreen      = color("#99CC00"),
+HoloDarkGreen  = color("#669900"),
+HoloOrange     = color("#FFBB33"),
+HoloDarkOrange = color("#FF8800"),
+HoloRed        = color("#FF4444"),
+HoloDarkRed    = color("#CC0000"),
 ```
 
   * **Table**: `Default = {}` (Empty table)
