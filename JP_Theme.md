@@ -24,13 +24,13 @@ git clone https://github.com/waiei/Group.ini-lua.git
 
 ![image](https://github.com/user-attachments/assets/d29239ca-80c6-4af8-8781-2965288fd5bd)
 
-実際に使用するのは `lua` フォルダの中にある `group_ini.lua` と `group_lua.lua` の2つとなります。
+実際に使用するのは `lua` フォルダの中にある `group_ini.lua` と `group_lua.lua`、 `group_pack.lua` の3つとなります。
 
 ![image](https://github.com/user-attachments/assets/cb3fa2dc-854c-490c-945d-e003f31a4ddc)
 
 ## テーマへの組み込み
 
-テーマ内の任意のフォルダに`group_ini.lua` と `group_lua.lua` を格納し、Scriptsフォルダ内にあるファイルから `group_lua.lua` をグローバル変数で呼び出してください。
+テーマ内の任意のフォルダに`group_ini.lua` と `group_lua.lua`、 `group_pack.lua` を格納し、Scriptsフォルダ内にあるファイルから `group_lua.lua` をグローバル変数で呼び出してください。
 
 `例`
 ```
@@ -39,6 +39,7 @@ git clone https://github.com/waiei/Group.ini-lua.git
 　　📁group
 　　　📄group_ini.lua
 　　　📄group_lua.lua
+　　　📄group_pack.lua
 　　📄Sample.lua
 　📄metrics.ini
 　📄ThemeInfo.ini
