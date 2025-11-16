@@ -2,11 +2,11 @@
 
 [JP (Original)](JP_Package)
 
-# For package creators
+# For Package Creators
 
-## Supports
+## Supported Themes
 
-Group.ini-lua works with the following themes
+Group.ini-lua is supported by the following themes:
 
 - Group.ini
   - WAIEI
@@ -15,19 +15,19 @@ Group.ini-lua works with the following themes
 - Group.lua
   - WAIEI CitMin
 
-There are themes other than the WAIEI series that support Group.ini-lua.
+*Note: Other themes not listed here may also support Group.ini-lua. We plan to update this list as support status becomes clear.*
 
 ----
 
-## How to create Group.ini-lua
+## How to Create Group.ini-lua Files
 
 ### Group.ini
 ![image](https://github.com/user-attachments/assets/f3a59427-047b-45f5-96ae-aba342335f85)
 
-Create a file named `group.ini` in the group folder and define each parameter.
+Create a file named `group.ini` inside the group folder and define each parameter as shown.
 ```
-// If you write it this way, it will be recognized as a comment
-#NAME:表示名;
+// Comments are written this way
+#NAME:Display Name;
 #METERTYPE:DDR X;
 #MENUCOLOR:1,1,1,1:1,0,0,1|songA;
 ```
@@ -35,128 +35,143 @@ Create a file named `group.ini` in the group folder and define each parameter.
 ### Group.lua
 ![image](https://github.com/user-attachments/assets/8220ee15-f761-43e1-8d8d-2a4cc113b546)
 
-Create a file named `group.lua` in the group folder and define the Lua code to return the table type.
+Create a file named `group.lua` inside the group folder and define the Lua code to return a table.
 ```Lua
--- If you write it this way, it will be recognized as a comment
+-- Comments are written this way
 return {
-  Name = '表示名',
-  MeterType = 'DDR X',
-  MenuColor = {
-    {
-      Default = color('1,1,1,1'),
-      Boss = color('1,0,0,1'),
+    Name = '表示名', -- Display Name (Multibyte characters supported)
+    MeterType = 'DDR X',
+    MenuColor = {
+        {
+            Default = color('1,1,1,1'),
+            Boss = color('1,0,0,1'),
+        },
+        Boss = {'songA'},
     },
-    Boss = {'songA'},
-  },
 }
-```
+````
 
-If both `group.ini` and `group.lua` exist, `group.lua` takes precedence.
+If both `group.ini` and `group.lua` files exist, **`group.lua` takes precedence.**
 
-----
+-----
 
 ## Name
 
-Define group folder names. It can display multibyte characters such as Japanese.
+Defines the group folder's display name. This allows the display of multibyte characters, such as Japanese, which are typically not supported for folder names.
 
 `group.ini`
+
 ```
+// Display Name (Multibyte characters supported)
 #NAME:表示名;
 ```
 
 `group.lua`
+
 ```
+-- Display Name (Multibyte characters supported)
 Name = '表示名'
 ```
 
-[More Details](EN_Package_Name)
+[More Details](https://www.google.com/search?q=EN_Package_Name)
 
-----
+-----
 
 ## GroupColor
 
-Sets the color of the group.
+Sets the color used for the group.
 
 `group.ini`
+
 ```
 #GROUPCOLOR:0,0,1.0,1.0;
 ```
 
 `group.lua`
+
 ```
 GroupColor = Color('Blue')
 ```
 
-[More Details](EN_Package_GroupColor)
+[More Details](https://www.google.com/search?q=EN_Package_GroupColor)
 
-----
+-----
 
 ## Url
 
-Define the URL of the package's website or other URL.
+Defines the URL (e.g., website or distribution link) associated with the package.
 
 `group.ini`
+
 ```
-#URL:https://sm.waiei.net/;
+#URL:[https://sm.waiei.net/](https://sm.waiei.net/);
 ```
 
 `group.lua`
+
 ```
-Url = 'https://sm.waiei.net/'
+Url = '[https://sm.waiei.net/](https://sm.waiei.net/)'
 ```
 
-[More Details](EN_Package_Url)
+[More Details](https://www.google.com/search?q=EN_Package_Url)
 
-----
+-----
 
 ## Comment
 
-Define comments such as an introduction to the package.
+Defines a comment, such as an introduction or description of the package.
 
 `group.ini`
+
 ```
-#COMMENT:Here is the package introduction.;
+// Package introduction comment
+#COMMENT:パッケージの紹介コメントです。;
 ```
 
 `group.lua`
+
 ```
-Comment = 'Here is the package introduction.'
+-- Package introduction comment
+Comment = 'パッケージの紹介コメントです。'
 ```
 
-[More Details](EN_Package_Comment)
+[More Details](https://www.google.com/search?q=EN_Package_Comment)
 
-----
+-----
 
 ## Series
 
-Define groups of the same series to be sortable in a specified order.
+Defines groups belonging to the same series, allowing them to be sorted in a specified order.
 
 `group.ini`
+
 ```
 #SERIES:1:groupZ:groupY:groupX;
 ```
 
 `group.lua`
+
 ```
 Series = {
-  Version = 1,
-  List = {
-    'groupZ',
-    'groupY',
-    'groupX',
-  }
+    Version = 1,
+    List = {
+        'groupZ',
+        'groupY',
+        'groupX',
+    }
 }
 ```
 
-[More Details](EN_Package_Series)
+[More Details](https://www.google.com/search?q=EN_Package_Series)
 
-----
+-----
 
 ## SortList
 
-Defines the order in which songs in a group are displayed and the default hidden songs.
+Defines the display order of songs within the group and specifies which songs are hidden by default.
 
 `group.ini`
+
 ```
 #SORTLIST_FRONT:songC:songA:songB;
 #SORTLIST_REAR:bossSong;
@@ -164,155 +179,168 @@ Defines the order in which songs in a group are displayed and the default hidden
 ```
 
 `group.lua`
+
 ```
 SortList = {
-  Front = {
-    'songC',
-    'songA',
-    'songB',
-  },
-  Rear = {
-    'bossSong',
-  },
-  Hidden = {
-    'secretSong',
-  },
+    Front = {
+        'songC',
+        'songA',
+        'songB',
+    },
+    Rear = {
+        'bossSong',
+    },
+    Hidden = {
+        'secretSong',
+    },
 },
 ```
 
-[More Details](EN_Package_SortList)
+[More Details](https://www.google.com/search?q=EN_Package_SortList)
 
-----
+-----
 
 ## OriginalName
 
-Defines the original name of the group folder. This parameter is intended to make the song folder be recognized as being in the correct folder even if only the song folder is moved to another group.
+Defines the original name of the group folder. This parameter ensures the song folder is correctly recognized, even if it has been moved to a different group.
 
-- This parameter can be set per song.
+  - This parameter can be set per song.
 
 `group.ini`
+
 ```
 #ORIGINALNAME:org_folder_name;
 ```
 
 `group.lua`
+
 ```
 OriginalName = 'org_folder_name'
 ```
 
-[More Details](EN_Package_OriginalName)
+[More Details](https://www.google.com/search?q=EN_Package_OriginalName)
 
-----
+-----
 
 ## MenuColor
 
-Sets the color of the music displayed on the music selection screen, etc. The location of the song title text, frame frame, and other areas that will be colored depends on the implementation of the theme.
+Sets the color used for the song on the music selection screen. The specific elements colored (text, frame, etc.) depend on the theme's implementation.
 
-- This parameter can be set per song.
+  - This parameter can be set per song.
 
 `group.ini`
+
 ```
 #MENUCOLOR:1,1,0,1;
 ```
 
 `group.lua`
+
 ```
 MenuColor = color('#ffff00ff')
 ```
 
-[More Details](EN_Package_MenuColor)
+[More Details](https://www.google.com/search?q=EN_Package_MenuColor)
 
-----
+-----
 
 ## MeterType
 
-Set the criteria for the difficulty level to be displayed on the music selection screen, etc. The part that changes depending on the setting depends on the implementation of the theme.
+Sets the scale or criteria for the difficulty rating displayed on the music selection screen. The exact visual effect depends on the theme's implementation.
 
-- This parameter can be set per song.
+  - This parameter can be set per song.
 
 `group.ini`
+
 ```
 #METERTYPE:DDR X;
 ```
 
 `group.lua`
+
 ```
 MeterType = 'DDR X'
 ```
 
-[More Details](EN_Package_MeterType)
+[More Details](https://www.google.com/search?q=EN_Package_MeterType)
 
-----
+-----
 
 ## LyricType
 
-Set how the lyrics are presented. The behavior of the setting depends on the implementation of the theme.
+Sets the display style or rendering method for lyrics. The resulting appearance depends on the theme's implementation.
 
-- This parameter can be set per song.
-- This parameter will be removed from the standard parameters of Group.ini-lua in the future.
+  - This parameter can be set per song.
+  - **Note:** This parameter is scheduled to be removed from the Group.ini-lua standard parameters in the future.
 
 `group.ini`
+
 ```
 #LYRICTYPE:Old;
 ```
 
 `group.lua`
+
 ```
 LyricType = 'Old'
 ```
 
-[More Details](EN_Package_LyricType)
+[More Details](https://www.google.com/search?q=EN_Package_LyricType)
 
-----
+-----
 
 ## ReceptorPosition
 
 Sets the position of the receptor (step zone).
 
-- This parameter can be set per song.
-- This parameter is not a standard parameter of Group.ini-lua.
+  - This parameter can be set per song.
+  - **Note:** This is not a standard Group.ini-lua parameter.
 
 `group.ini`
+
 ```
 #RECEPTORPOSITION:StepMania3|songA|songB:StepMania5|songC;
 ```
 
 `group.lua`
+
 ```
 ReceptorPosition = {
-  StepMania3 = {'songA', 'songB'},
-  StepMania5 = {'songC'},
+    StepMania3 = {'songA', 'songB'},
+    StepMania5 = {'songC'},
 }
 ```
 
-[More Details](EN_Package_ReceptorPosition)
+[More Details](https://www.google.com/search?q=EN_Package_ReceptorPosition)
 
-----
+-----
 
 ## Stage
 
-Defines the dance stage to be displayed in the background of the game screen.
+Defines the dance stage to be displayed in the game background.
 
-- This parameter can be set per song.
-- This parameter is not a standard parameter of Group.ini-lua.
+  - This parameter can be set per song.
+  - **Note:** This is not a standard Group.ini-lua parameter.
 
 `group.ini`
+
 ```
 #STAGE:(YA) TATAMI;
 ```
 
 `group.lua`
+
 ```
 Stage = '(YA) TATAMI'
 ```
 
-[More Details](EN_Package_Stage)
+[More Details](https://www.google.com/search?q=EN_Package_Stage)
 
-----
+-----
 
 ## Folder
 
-Define a folder where only certain songs can be played.
+Defines folders used for Boss folders or folders where only specific songs are playable.
 
-- This parameter replaces the EXFolder function implemented before WAIEI2.
-- Not implemented as of January 2025. It will be implemented as a priority feature in the future.
+- This parameter replaces the EXFolder function implemented in WAIEI2 and earlier versions.
+- **Status:** Not implemented as of January 2025. Implementation is planned as a priority feature.
