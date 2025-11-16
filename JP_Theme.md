@@ -84,118 +84,139 @@ return Def.ActorFrame({})
 
 グループフォルダ内に存在するGroup.ini/Group.luaをスキャンして利用可能な状態にする。
 
-`Scan(string p1)`
-- p1 (option): グループ名
+`Scan(string groupName)`
+
+  * `groupName` (option): グループ名
 
 ### Raw
 
 指定したパラメータの値をGroup.luaのフォーマットで取得する。
 
-`Raw(string p1, string p2)`
-- p1: グループ名
-- p2 (option): パラメータ名
+`Raw(string groupName, string key)`
+
+  * `groupName`: グループ名
+  * `key` (option): パラメータ名
 
 ### Name
 
 指定グループのNameパラメータの値を取得する。
 
-`Name(string p1)`
-- p1: グループ名
+`Name(string groupName)`
+
+  * `groupName`: グループ名
 
 ### GroupColor
 
 指定グループのGroupColorパラメータの値を取得する。
 
-`Name(string p1)`
-- p1: グループ名
+`GroupColor(string groupName)`
+
+  * `groupName`: グループ名
 
 ### Url
 
 指定グループのUrlパラメータの値を取得する。
 
-`Url(string p1)`
-- p1: グループ名
+`Url(string groupName)`
+
+  * `groupName`: グループ名
 
 ### Comment
 
 指定グループのCommentパラメータの値を取得する。
 
-`Comment(string p1)`
-- p1: グループ名
+`Comment(string groupName)`
+
+  * `groupName`: グループ名
 
 ### OriginalName
 
 指定楽曲のOriginalNameパラメータの値を取得する。
 
-`OriginalName(song p1)`
-- p1: Song型
+`OriginalName(song song)`
+
+  * `song`: Song型
 
 ### MenuColor
 
 指定楽曲のMenuColorパラメータの値を取得する。
 
-`MenuColor(song p1)`
-- p1: Song型
+`MenuColor(song song)`
+
+  * `song`: Song型
 
 ### MeterType
 
 指定楽曲のMeterTypeパラメータの値を取得する。
 
-`MeterType(song p1)`
-- p1: Song型
+`MeterType(song song)`
+
+  * `song`: Song型
 
 ### LyricType（廃止予定）
 
 指定楽曲のLyricTypeパラメータの値を取得する。<br>
-この関数は廃止予定です。
+この関数は廃止予定です。Customを使用してください。
 
-`LyricType(song p1)`
-- p1: Song型
+`LyricType(song song)`
+
+  * `song`: Song型
+
+**戻り値:** `(定義値: mixed, 楽曲単位のパラメータ: table)`
 
 ### Custom
 
 グループまたは楽曲の指定パラメータの値を取得する。
 
-`Custom(string/song p1, string p2, string p3)`
-- p1: グループ名またはSong型
-- p2: パラメータ名
-- p3 (option): 定義名
+`Custom(string/song groupOrSong, string key, string defineName)`
+
+  * `groupOrSong`: グループ名またはSong型
+  * `key`: パラメータ名
+  * `defineName` (option): 定義名
+
+**戻り値:** `(定義値: mixed, 楽曲単位のパラメータ: table)`
 
 ### GroupSort
 
 グループ内の楽曲をGroup.ini-luaのルールでソートして取得する。
 
-`GroupSort(string p1)`
-- p1: グループ名
+`GroupSort(string groupName)`
+
+  * `groupName`: グループ名
 
 ### Sort
 
 Preferredソート用の定義ファイルを作成する。
 
-`Sort(string p1, bool p2)`
-- p1: Preferredソート定義ファイル名
-- p2 (option): Group.ini-luaのNameパラメータでソート（デフォルト: true）
+`Sort(string sortName, bool groupNameSort, table option)`
+
+  * `sortName`: Preferredソート定義ファイル名
+  * `groupNameSort` (option): Group.ini-luaのNameパラメータでソート（デフォルト: true）
+  * `option` (option): フィルタオプション（例: `{FilterMode='Only', GroupList={'GroupA'}}`）
 
 ### AddKey
 
 取り扱うパラメータを新しく定義する。
 
-`AddKey(string p1, string p2, mixed p3)`
-- p1: パラメータ名
-- p2: number/string/table/mixed/functionのいずれか
-- p3 (option): 定義が未設定の場合に設定される値
+`AddKey(string key, string typeString, mixed define)`
+
+  * `key`: パラメータ名
+  * `typeString`: number/string/table/mixed/functionのいずれか
+  * `define` (option): 定義が未設定の場合に設定される値
 
 ### Fallback
 
 指定パラメータのデフォルト値を取得する。
 
-`Fallback(string p1)`
-- p1: パラメータ名
+`Fallback(string key)`
+
+  * `key`: パラメータ名
 
 ### Define
 
 指定パラメータの定義を取得する。
 
-`Define(string p1, string p2)`
-- p1: グループ名
-- p2: パラメータ名
+`Define(string groupName, string key)`
+
+  * `groupName`: グループ名
+  * `key`: パラメータ名
