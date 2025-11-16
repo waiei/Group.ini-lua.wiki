@@ -1,4 +1,4 @@
-[Home](Home) / [Japanese](Japanese) / [テーマ製作者向け資料](JP_Theme)
+[Home](Home) / [Japanese](Japanese) / [JP_Theme](JP_Theme)
 
 ## Scan
 
