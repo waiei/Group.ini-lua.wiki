@@ -51,6 +51,20 @@ The `Name` key is recognized, and the group name is therefore treated as **"Text
 
 Essentially, the `Group.ini` format of `#Key:Value;` can be replaced with the `Group.lua` format of `Key = 'Value',`.
 
+`Group.ini`
+```Plain Text
+#NAME:テキスト;
+#MENUCOLOR:1.0,0.0,0.0,1.0;
+```
+
+`Group.lua`
+```Lua
+return {
+    Name = 'テキスト',
+    MenuColor = '1.0,0.0,0.0,1.0',
+}
+```
+
 | Parameter | Group.ini | Group.lua |
 | :--- | :--- | :--- |
 | Name | `#NAME:テキスト;` | `Name = 'テキスト',` |
