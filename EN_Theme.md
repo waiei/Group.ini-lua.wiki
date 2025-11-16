@@ -96,7 +96,7 @@ return Def.ActorFrame({})
 
 ## Exposed Functions
 
-### Scan
+### [Scan](EN_Theme_Scan)
 
 Scans `Group.ini` / `Group.lua` files within group folders and makes the data available for use.
 
