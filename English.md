@@ -2,14 +2,14 @@
 
 [JP (Original)](Japanese)
 
-# Group.ini-lua Documents
+# Group.ini-lua Documentation
 
-Group.ini and Group.lua documents for theme creators and package creators.
+Documentation page for **Theme Developers** and **Package Creators** covering the use of Group.ini and Group.lua.
 
-EN page is a translation of Japanese page using DeepL.
+The EN page is a translation of the Japanese source page, generated using DeepL and/or Gemini.
 
-## Document List
+## Document Index
 
-- [Group.lua Rules](EN_Group_lua_Format)
-- [For theme creators (How to introduce Group.ini-lua)](EN_Theme)
-- [For package creators (How to Create Group.ini-lua)](EN_Package)
+- [Group.lua Format and Rules](EN_Group_lua_Format)
+- [For Theme Developers (Group.ini-lua Integration)](EN_Theme)
+- [For Package Creators (Group.ini-lua File Specification)](EN_Package)
