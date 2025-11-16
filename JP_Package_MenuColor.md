@@ -18,7 +18,7 @@ Group.iniではMenuColorキーに対して色を設定してください。
 
 `Group.ini`
 ```Plain Text
-#MENUCOLOR:0.0, 1.0, 0.0, 1.0;
+#MENUCOLOR:0.0,1.0,0.0,1.0;
 ```
 
 Group.luaではMenuColorキーに対して色を指定してください。  
