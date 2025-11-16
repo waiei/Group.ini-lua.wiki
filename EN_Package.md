@@ -2,7 +2,7 @@
 
 [JP (Original)](JP_Package)
 
-# For Package Creators
+# Package Creators' Documentation
 
 ## Supported Themes
 
