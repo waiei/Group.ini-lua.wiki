@@ -241,4 +241,4 @@ The **first definition** serves as the default value.
 
 Folder names are recognized in a case-insensitive manner.
 
-The description method for `SortList` is different; please refer to its dedicated page.
+The description method for `SortList` is different; please refer to [its dedicated page](EN_Package_SortList).
