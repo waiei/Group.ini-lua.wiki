@@ -1,3 +1,5 @@
+[Home](Home) / [Japanese](Japanese)
+
 # Group.lua API リファレンス (テーマ開発者向け)
 
 ※Geminiによる自動出力のため内容精査中
@@ -51,6 +53,4 @@
 | :--- | :--- | :--- | :--- |
 | **GroupSort** | `SortList` パラメータに従ってソートされた、グループ内の楽曲リストを取得します。 | `groupName` (string) : グループフォルダ名。 | ソート詳細 (`Dir`, `Song`, `Sort`, `Name`) を含む楽曲のテーブル。 |
 | **Sort** | グループとシリーズの定義に基づいて、StepMania の推奨ソートファイル (`SongManager [sortName].txt`) を作成します。 | `sortName` (string, optional) : ファイル名のサフィックス（デフォルト: 'Group'）。 <br> `groupNameSort` (boolean, optional) : グループを表示名（`Name` パラメータ）でソートするかどうか（デフォルト: true）。 <br> `option` (table, optional) : グループの包含/除外のための `{FilterMode, GroupList}` オプション。 | なし |
-| **FolderSong** | 特定の楽曲/楽曲パスが `Folder` 識別子によって定義された表示条件を満たしているかチェックします。 | `songOrPath` (Song object または string) : 楽曲またはそのフォルダパス。 <br> `defineName` (string) : `Folder` パラメータで定義された識別子。 | boolean (条件が満たされている/設定されていない場合は True、それ以外は False) |
-| **FolderList** | 定義されたすべての `Folder` 識別子と、表示条件によってフィルタリングされたそれらに属する楽曲のリストを取得します。 | `groupName` (string) : グループフォルダ名。 <br> `activeOnly` (boolean, optional) : 表示条件を満たすフォルダのみを含めるかどうか（デフォルト: true）。 | Table `{ [defineName] = {songFolderNames}, ... }` |
-| **Folder** | グループ内の特定の `Folder` 識別子に関する詳細情報（Name, Jacket, Banner, Condition）を取得します。 | `groupName` (string) : グループフォルダ名。 <br> `defineName` (string) : `Folder` 識別子。 | Table `{Defined, Name, Jacket, Banner, Condition}` |
+
