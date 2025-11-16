@@ -104,13 +104,13 @@ Defines the URL (e.g., website or distribution link) associated with the package
 `group.ini`
 
 ```
-#URL:[https://sm.waiei.net/](https://sm.waiei.net/);
+#URL:https://sm.waiei.net/;
 ```
 
 `group.lua`
 
 ```Lua
-Url = '[https://sm.waiei.net/](https://sm.waiei.net/)'
+Url = 'https://sm.waiei.net/'
 ```
 
 [More Details](https://github.com/waiei/Group.ini-lua/wiki/EN_Package_Url)
