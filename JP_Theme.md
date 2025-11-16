@@ -81,7 +81,7 @@ return Def.ActorFrame({})
 
 ## 追加される関数
 
-### Scan
+### [Scan](EN_Theme_Scan)
 
 グループフォルダ内に存在するGroup.ini/Group.luaをスキャンして利用可能な状態にする。
 
