@@ -68,7 +68,7 @@ Defines the group folder's display name. This allows the display of multibyte ch
 
 `group.lua`
 
-```
+```Lua
 -- Display Name (Multibyte characters supported)
 Name = '表示名'
 ```
@@ -89,7 +89,7 @@ Sets the color used for the group.
 
 `group.lua`
 
-```
+```Lua
 GroupColor = Color('Blue')
 ```
 
@@ -109,7 +109,7 @@ Defines the URL (e.g., website or distribution link) associated with the package
 
 `group.lua`
 
-```
+```Lua
 Url = '[https://sm.waiei.net/](https://sm.waiei.net/)'
 ```
 
@@ -130,7 +130,7 @@ Defines a comment, such as an introduction or description of the package.
 
 `group.lua`
 
-```
+```Lua
 -- Package introduction comment
 Comment = 'パッケージの紹介コメントです。'
 ```
@@ -151,7 +151,7 @@ Defines groups belonging to the same series, allowing them to be sorted in a spe
 
 `group.lua`
 
-```
+```Lua
 Series = {
     Version = 1,
     List = {
@@ -180,7 +180,7 @@ Defines the display order of songs within the group and specifies which songs ar
 
 `group.lua`
 
-```
+```Lua
 SortList = {
     Front = {
         'songC',
@@ -214,7 +214,7 @@ Defines the original name of the group folder. This parameter ensures the song f
 
 `group.lua`
 
-```
+```Lua
 OriginalName = 'org_folder_name'
 ```
 
@@ -236,7 +236,7 @@ Sets the color used for the song on the music selection screen. The specific ele
 
 `group.lua`
 
-```
+```Lua
 MenuColor = color('#ffff00ff')
 ```
 
@@ -258,7 +258,7 @@ Sets the scale or criteria for the difficulty rating displayed on the music sele
 
 `group.lua`
 
-```
+```Lua
 MeterType = 'DDR X'
 ```
 
@@ -281,7 +281,7 @@ Sets the display style or rendering method for lyrics. The resulting appearance 
 
 `group.lua`
 
-```
+```Lua
 LyricType = 'Old'
 ```
 
@@ -304,7 +304,7 @@ Sets the position of the receptor (step zone).
 
 `group.lua`
 
-```
+```Lua
 ReceptorPosition = {
     StepMania3 = {'songA', 'songB'},
     StepMania5 = {'songC'},
@@ -330,7 +330,7 @@ Defines the dance stage to be displayed in the game background.
 
 `group.lua`
 
-```
+```Lua
 Stage = '(YA) TATAMI'
 ```
 
