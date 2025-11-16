@@ -34,7 +34,7 @@ git clone https://github.com/waiei/Group.ini-lua.git
 
 The three files actually used are `group_ini.lua`, `group_lua.lua` and `group_pack.lua`, located inside the `lua` folder.
 
-![image](https://github.com/user-attachments/assets/cb3fa2dc-854c-490c-945d-e003f31a4ddc)
+<img width="469" height="256" alt="image" src="https://github.com/user-attachments/assets/42b29bdf-d9e7-4c04-a854-3329138a6dc0" />
 
 -----
 
