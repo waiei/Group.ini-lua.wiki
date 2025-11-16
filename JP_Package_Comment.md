@@ -1,6 +1,6 @@
 [Home](Home) / [Japanese](Japanese) / [JP_Package](JP_Package)
 
-# Url：パッケージのコメントを定義
+# Comment：パッケージのコメントを定義
 
 サポートテーマ: `なし`
 
