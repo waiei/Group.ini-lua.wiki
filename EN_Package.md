@@ -73,7 +73,7 @@ Defines the group folder's display name. This allows the display of multibyte ch
 Name = '表示名'
 ```
 
-[More Details](https://www.google.com/search?q=EN_Package_Name)
+[More Details](https://github.com/waiei/Group.ini-lua/wiki/EN_Package_Name)
 
 -----
 
@@ -93,7 +93,7 @@ Sets the color used for the group.
 GroupColor = Color('Blue')
 ```
 
-[More Details](https://www.google.com/search?q=EN_Package_GroupColor)
+[More Details](https://github.com/waiei/Group.ini-lua/wiki/EN_Package_GroupColor)
 
 -----
 
@@ -113,7 +113,7 @@ Defines the URL (e.g., website or distribution link) associated with the package
 Url = '[https://sm.waiei.net/](https://sm.waiei.net/)'
 ```
 
-[More Details](https://www.google.com/search?q=EN_Package_Url)
+[More Details](https://github.com/waiei/Group.ini-lua/wiki/EN_Package_Url)
 
 -----
 
@@ -135,7 +135,7 @@ Defines a comment, such as an introduction or description of the package.
 Comment = 'パッケージの紹介コメントです。'
 ```
 
-[More Details](https://www.google.com/search?q=EN_Package_Comment)
+[More Details](https://github.com/waiei/Group.ini-lua/wiki/EN_Package_Comment)
 
 -----
 
@@ -162,7 +162,7 @@ Series = {
 }
 ```
 
-[More Details](https://www.google.com/search?q=EN_Package_Series)
+[More Details](https://github.com/waiei/Group.ini-lua/wiki/EN_Package_Series)
 
 -----
 
@@ -196,7 +196,7 @@ SortList = {
 },
 ```
 
-[More Details](https://www.google.com/search?q=EN_Package_SortList)
+[More Details](https://github.com/waiei/Group.ini-lua/wiki/EN_Package_SortList)
 
 -----
 
@@ -218,7 +218,7 @@ Defines the original name of the group folder. This parameter ensures the song f
 OriginalName = 'org_folder_name'
 ```
 
-[More Details](https://www.google.com/search?q=EN_Package_OriginalName)
+[More Details](https://github.com/waiei/Group.ini-lua/wiki/EN_Package_OriginalName)
 
 -----
 
@@ -240,7 +240,7 @@ Sets the color used for the song on the music selection screen. The specific ele
 MenuColor = color('#ffff00ff')
 ```
 
-[More Details](https://www.google.com/search?q=EN_Package_MenuColor)
+[More Details](https://github.com/waiei/Group.ini-lua/wiki/EN_Package_MenuColor)
 
 -----
 
@@ -262,7 +262,7 @@ Sets the scale or criteria for the difficulty rating displayed on the music sele
 MeterType = 'DDR X'
 ```
 
-[More Details](https://www.google.com/search?q=EN_Package_MeterType)
+[More Details](https://github.com/waiei/Group.ini-lua/wiki/EN_Package_MeterType)
 
 -----
 
@@ -285,7 +285,7 @@ Sets the display style or rendering method for lyrics. The resulting appearance 
 LyricType = 'Old'
 ```
 
-[More Details](https://www.google.com/search?q=EN_Package_LyricType)
+[More Details](https://github.com/waiei/Group.ini-lua/wiki/EN_Package_LyricType)
 
 -----
 
@@ -311,7 +311,7 @@ ReceptorPosition = {
 }
 ```
 
-[More Details](https://www.google.com/search?q=EN_Package_ReceptorPosition)
+[More Details](https://github.com/waiei/Group.ini-lua/wiki/EN_Package_ReceptorPosition)
 
 -----
 
@@ -334,7 +334,7 @@ Defines the dance stage to be displayed in the game background.
 Stage = '(YA) TATAMI'
 ```
 
-[More Details](https://www.google.com/search?q=EN_Package_Stage)
+[More Details](https://github.com/waiei/Group.ini-lua/wiki/EN_Package_Stage)
 
 -----
 
