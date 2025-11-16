@@ -2,75 +2,83 @@
 
 [JP (Original)](JP_Package_Series)
 
-# Series: Series definition and sorting
+# Series: Defining and Sorting Series Groups
 
-Supports: `WAIEI CitMin`
+**Supported Themes:** `WAIEI CitMin`
 
-Groups are grouped together as a specific series and control the order in which group folders are displayed.
+This parameter groups multiple folders together as a specific series, which controls the **display order** of those group folders.
 
-- This parameter is defined one for a group.
+- This parameter is defined once per group.
 
-## Basic
+---
 
-In Group.ini, specify the version and group folder name for the Series key.
+## Basic Usage
+
+In `Group.ini`, specify the **Version** and the **Group Folder Names** for the `SERIES` key, separated by colons.
 
 `Group.ini`
 ```Plain Text
 #SERIES:1:MyGroupZ:MyGroupY:MyGroupX;
-```
+````
 
-In Group.lua, specify the Version and group folder name in List for the Series key.
+In `Group.lua`, specify the **Version** and the **Group Folder Names** within the `List` table for the `Series` key.
 
 `Group.lua`
-```Lua
+
+```lua
 return {
-  Series = {
-    Version = 1,
-    List = {
-      'MyGroupZ',
-      'MyGroupY',
-      'MyGroupX',
+    Series = {
+        Version = 1,
+        List = {
+            'MyGroupZ',
+            'MyGroupY',
+            'MyGroupX',
+        }
     }
-  }
 }
 ```
 
-## Example
+-----
+
+## Implementation Example
 
 ![image](https://github.com/user-attachments/assets/5edf1e0f-ada2-4801-955f-cb97629e330b)
 
-In this case, the order is First(1st) -> Fourth(4th) -> Second(2nd) -> Third(3rd) because they are arranged in ABC order.
+In this default state, the groups are arranged alphabetically, resulting in the display order: First(1st) → Fourth(4th) → Second(2nd) → Third(3rd).
 
-Define the following
+Define the sorting order as follows:
 
 `MyGroup Fourth/Group.ini`
-```Plain Text
+
+```plain Text
 #SERIES:4:MyGroup First:MyGroup Second:MyGroup Third:MyGroup Fourth;
 ```
 
 `MyGroup Fourth/Group.lua`
-```Lua
+
+```lua
 return {
-  Series = {
-    Version = 4,
-    List = {
-      'MyGroup First',
-      'MyGroup Second',
-      'MyGroup Third',
-      'MyGroup Fourth',
+    Series = {
+        Version = 4,
+        List = {
+            'MyGroup First',
+            'MyGroup Second',
+            'MyGroup Third',
+            'MyGroup Fourth',
+        }
     }
-  }
 }
 ```
 
-This will display them in the expected order. In the above example, NAME is also defined, but it is omitted because it is unnecessary for the sake of explanation.
+This will display them in the expected numerical order. (The `NAME` parameter is also defined in this example but omitted here for clarity.)
 
 ![image](https://github.com/user-attachments/assets/0e5c3bc6-bc98-4521-bf22-7a4992cd28f2)
 
-Furthermore, when adding a new group in the same series from here, it will be recognized in priority by specifying a higher version without any modification to the original Group.ini-lua.
+Furthermore, when adding a new group to the same series, it will be prioritized and recognized simply by defining a **higher Version** in the new group's `Group.ini-lua` file, without needing to modify the original file.
 
 `MyGroup Fifth/Group.ini`
-```Plain Text
+
+```plain Text
 #SERIES:
 5:
 MyGroup First:
@@ -81,18 +89,19 @@ MyGroup Fifth;
 ```
 
 `MyGroup Fifth/Group.lua`
-```Lua
+
+```lua
 return {
-  Series = {
-    Version = 5,
-    List = {
-      'MyGroup First',
-      'MyGroup Second',
-      'MyGroup Third',
-      'MyGroup Fourth',
-      'MyGroup Fifth',
+    Series = {
+        Version = 5,
+        List = {
+            'MyGroup First',
+            'MyGroup Second',
+            'MyGroup Third',
+            'MyGroup Fourth',
+            'MyGroup Fifth',
+        }
     }
-  }
 }
 ```
 
