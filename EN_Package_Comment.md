@@ -2,29 +2,32 @@
 
 [JP (Original)](JP_Package_Comment)
 
-# Url: Define package comments
+# Comment: Defining the Package Description
 
-Supports: `N/A`
+**Supported Themes:** `None`
 
-You can include any text you wish, such as an introductory comment for the package. 
-It is up to the theme implementation to decide how to use the comments you set.
+You can include any arbitrary text, such as an introductory description for the package.<br>
+How the defined comment is utilized depends entirely on the theme's implementation.
 
-- This parameter cannot be defined more than once for a group.
+- This parameter is defined once per group.
 
-## Basic
+---
 
-In Group.ini, the text specified in the Comment key is treated as a comment. Use `|` to break the line.
+## Basic Usage
+
+In `Group.ini`, specify the text for the `COMMENT` key. Use the pipe character (`|`) for line breaks.
 
 `Group.ini`
 ```Plain Text
-#COMMENT:This is the introductory comment for the package.|Line breaks are separated by vertical lines.;
-```
+#COMMENT:This is the package introduction comment.|Line breaks are separated by vertical lines.;
+````
 
-In Group.lua, specify text for the Comment key. It is a Lua string, so use `\n` to break the line.
+In `Group.lua`, specify the text for the `Comment` key. Since it is a Lua string, use `\n` for line breaks.
 
 `Group.lua`
-```Lua
+
+```lua
 return {
-    Comment = 'This is the introductory comment for the package.\nUse control characters to break lines.',
+    Comment = 'This is the package introduction comment.\nUse the control character for line breaks.',
 }
 ```
